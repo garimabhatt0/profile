@@ -21,7 +21,6 @@
 ### 💻 Hard Skills
 
 * WordPress Website Management
-* Content Creation & Updates
 * Sales & Marketing Strategy
 * Event Planning & Outreach Execution
 * Python (Basics), SymPy, NumPy
@@ -58,7 +57,7 @@
 
 * 💼 LinkedIn: *Add your LinkedIn link here*
 * 🌐 Portfolio/Website: *Add your website link here*
-* 📧 Email: *[your-email@example.com](mailto:your-email@example.com)*
+* 📧 Email: garima.bhatt80@gmail.com
 
 ---
 
